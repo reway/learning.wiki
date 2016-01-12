@@ -1,1 +1,1 @@
-Welcome to the learning wiki!
+# [Learning Resources](https://github.com/reway/learning/wiki/Learning-resources)
