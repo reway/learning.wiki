@@ -1,1 +1,1 @@
-# [Learning Resources](https://github.com/reway/learning/wiki/Learning-resources)
+[Learning Resources](https://github.com/reway/learning/wiki/Learning-resources)
