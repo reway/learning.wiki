@@ -1,2 +1,3 @@
 [Learning Resources](https://github.com/reway/learning/wiki/Learning-resources)
 * Store huge number of images: https://github.com/chrislusf/seaweedfs
+* Offline store: http://blog.couchbase.com/2016/january/introducing-the-react-native-couchbase-lite-module
