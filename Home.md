@@ -2,3 +2,4 @@
 * Store huge number of images: https://github.com/chrislusf/seaweedfs
 * Offline store: http://blog.couchbase.com/2016/january/introducing-the-react-native-couchbase-lite-module
 * https://egghead.io/series/getting-started-with-redux
+* http://developer.couchbase.com/documentation/mobile/1.1.0/get-started/sync-gateway-overview/index.html
