@@ -7,3 +7,5 @@
 * ReactNative-Redux example
   * https://github.com/marmelab/Posters_Galore_Android
   * https://github.com/just4fun/uestc-bbs-react-native
+
+* Deployment guideline on iOS
