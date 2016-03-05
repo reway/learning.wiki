@@ -9,3 +9,4 @@
   * https://github.com/just4fun/uestc-bbs-react-native
 
 * Deployment guideline on iOS
+  * https://weluse.de/blog/react-native-deployment-with-fastlane.html
