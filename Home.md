@@ -10,3 +10,5 @@
 
 * Deployment guideline on iOS
   * https://weluse.de/blog/react-native-deployment-with-fastlane.html
+
+* Why ReactNative: https://www.upwork.com/hiring/mobile/react-native-hybrid-app-development/
