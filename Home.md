@@ -12,3 +12,5 @@
   * https://weluse.de/blog/react-native-deployment-with-fastlane.html
 
 * Why ReactNative: https://www.upwork.com/hiring/mobile/react-native-hybrid-app-development/
+
+* App icons: http://www.designbolts.com/2013/10/24/25-absolutely-free-beautiful-ios-ipadiphone-app-icons-sets-to-download/
