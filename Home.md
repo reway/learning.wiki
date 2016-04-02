@@ -14,3 +14,6 @@
 * Why ReactNative: https://www.upwork.com/hiring/mobile/react-native-hybrid-app-development/
 
 * App icons: http://www.designbolts.com/2013/10/24/25-absolutely-free-beautiful-ios-ipadiphone-app-icons-sets-to-download/
+* Geo:
+  * Tutorial: http://tugdualgrall.blogspot.com/2014/08/introduction-to-mongodb-geospatial.html
+  * To test GeoJSON: http://geojsonlint.com/
